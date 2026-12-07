@@ -133,7 +133,7 @@ function end(){
  $("o").textContent=ok+" ข้อ";$("x").textContent=(N-ok)+" ข้อ";$("t").textContent=(T/1000).toFixed(0)+" วิ";
  $("av").textContent="เวลาเฉลี่ย "+(T/N/1000).toFixed(1)+" วินาที/ข้อ";
  $("wr").innerHTML=W.length?W.map(q=>"<span>"+q[0]+" "+q[1].replace(/\s*\(.*\)/,"")+" → "+q[2]+"</span>").join(""):"<span>ตอบถูกทุกข้อ 🎯</span>";save();}
-const API=""; // วาง URL ของ Google Apps Script ที่นี่ (ดูวิธีตั้งค่า)
+const API=""; https://script.googleusercontent.com/macros/echo?user_content_key=AYwcFuoTuqkqKiyRiRkvcGFrj9qEZlBZdHqJLTCWIW2nFHq2F14mKFZObRHg0hOlDh1pojZtZ1XeVBMMRDnbTi5t7uRhlu9McEdydx-eK30lBQhQZYOyXCMODYra3VZqaeTqynq8lmdSH0ktfbYX13dQBmxPMjwIddNEfJIekRoZcRcTD0x9vsLwhefrUcrrE1qVCO5Ei3oRAVt2rPLj__7JlRjE_Am539sXze0Ouwud3q5-mA0kr0LbN0cBSxVGxhp6AB9TmALHNq3th77NqNzI1DwVYsN5Lw&lib=M8-qdGA9mChK_q6JY7qmoqNyQtTLIaGOT
 const KEY="mg_results";
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function lcl(){try{return JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){return[]}}
